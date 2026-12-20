@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta name="versie" content="v49">
+<meta name="versie" content="v50">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jean-Marc Bilderbeek | Kaderloos</title>
 <meta name="description" content="Jean-Marc Bilderbeek. Veranderkundige voor organisaties, teams of jezelf. [ICT-]changemanager, executive coach, trainer &amp; keynote spreker. Kaderloos, Smoothieclub en Blending Forces.">
@@ -576,7 +576,7 @@
   // offline: het kaartje wordt op de telefoon bewaard, zodat het ook zonder internet opent
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => {});
   // nieuwe versie online? dan laadt het kaartje zichzelf opnieuw (bij openen en bij terugkomen in de app)
-  const mijnVersie = 'v49';
+  const mijnVersie = 'v50';
   function checkVersie() {
     if (!navigator.onLine) return;
     fetch('./?check=' + Date.now(), { cache: 'no-store' }).then(r => r.text()).then(t => {
@@ -587,5 +587,7 @@
   checkVersie();
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkVersie(); });
 </script>
+<!-- bezoekersteller zonder cookies (kaderloos.goatcounter.com); telt het kaartje als /vcard -->
+<script data-goatcounter="https://kaderloos.goatcounter.com/count" data-goatcounter-settings='{"path": "/vcard", "title": "vCard Jean-Marc Bilderbeek"}' async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
